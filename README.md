@@ -63,6 +63,10 @@ Download `bank.csv` from the UCI page above and place it next to the notebook (o
 - Compare with logistic regression and gradient boosting; handle class imbalance.
 - Remove `duration` and re-evaluate.
 
+## License
+
+MIT, see [LICENSE](LICENSE).
+
 ## Author
 
 Mark Ayman · [GitHub](https://github.com/Mark-be4o)
