@@ -2,6 +2,6 @@ pandas
 numpy
 scikit-learn
 tensorflow
-plotly
 seaborn
 matplotlib
+streamlit
